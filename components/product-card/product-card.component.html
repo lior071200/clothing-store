@@ -1,0 +1,7 @@
+<div class="product-card">
+  <img [src]="product.imageUrl" [alt]="product.name">
+  <h3>{{ product.name }}</h3>
+  <p class="category">{{ product.category }}</p>
+  <span class="price">${{ product.price }}</span>
+  <button class="add-btn" (click)="onAdd()">Add to Cart</button>
+</div>

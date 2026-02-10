@@ -1,0 +1,76 @@
+// Variables for consistent look - Requirement: SCSS Usage
+$card-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+$card-shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.15);
+$accent-color: #333; // Dark/Luxury theme
+$price-color: #27ae60;
+$transition-speed: 0.3s;
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: all $transition-speed ease;
+  box-shadow: $card-shadow;
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%; // Make all cards same height
+
+  &:hover {
+    transform: translateY(-8px); // Subtle lift effect
+    box-shadow: $card-shadow-hover;
+  }
+
+  img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; // Maintains aspect ratio of your clothing photos
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+    color: $accent-color;
+    margin: 10px 0;
+    font-weight: 600;
+  }
+
+  .category {
+    color: #999;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+
+  .price {
+    font-size: 1.3rem;
+    color: $price-color;
+    font-weight: 700;
+    margin: 15px 0;
+    display: block;
+  }
+
+  .add-btn {
+    background-color: $accent-color;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background $transition-speed;
+
+    &:hover {
+      background-color: #555;
+    }
+    
+    &:active {
+      transform: scale(0.95); // Click effect
+    }
+  }
+}

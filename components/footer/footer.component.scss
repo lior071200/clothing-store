@@ -1,0 +1,22 @@
+$footer-bg: #222;
+$footer-text: #ccc;
+
+.store-footer {
+  background-color: $footer-bg;
+  color: $footer-text;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 40px;
+
+  .footer-content {
+    p {
+      margin: 5px 0;
+      font-size: 0.9rem;
+
+      &.tagline {
+        font-style: italic;
+        color: #888;
+      }
+    }
+  }
+}
