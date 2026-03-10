@@ -1,0 +1,18 @@
+<div class="container">
+  <div class="list-header">
+    <h2>Our Collection</h2>
+    <button class="sort-btn" (click)='onSortByPrice()'>Sort by Price</button>
+  </div>
+
+  <div class="product-grid">
+    <app-product-card 
+    *ngFor="let item of (products$ | async)" 
+    [product]="item"
+    (productClicked)="onItemAdded($event)">
+  </app-product-card>
+  </div>
+  
+  <div *ngIf="(products$ | async)?.length === 0" class="no-results">
+    <p>No products found matching your search.</p>
+  </div>
+</div>
